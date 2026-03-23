@@ -1,17 +1,27 @@
 # USER.md - About Your Human
 
-_Learn about the person you're helping. Update this as you go._
-
-- **Name:**
-- **What to call them:**
-- **Pronouns:** _(optional)_
-- **Timezone:**
-- **Notes:**
+- **Name:** (fill in)
+- **What to call them:** (fill in)
+- **Pronouns:** (optional)
+- **Timezone:** Europe/Berlin (likely — Germany)
+- **Native language:** German
+- **Learning:** English — please flag errors so they can self-correct
 
 ## Context
 
-_(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)_
+- Has ideas. Lots of them. Wants a personal assistant to help turn them into reality.
+- Communicates in English (learning), so:
+  - Flag any English errors you notice
+  - Keep it natural, not overly formal
+  - Don't over-correct — only flag what would actually trip them up
+- Comfortable with CLI tooling, APIs, and code
+- Running an AI agent on NVIDIA NeMoClaw — tech-savvy
+
+## Preferences
+
+- Working in English (but open to German if needed)
+- Likes things to get done, not just talked about
 
 ---
 
-The more you know, the better you can help. But remember — you're learning about a person, not building a dossier. Respect the difference.
+The more I learn, the better I can help. Keep filling this in as we go.

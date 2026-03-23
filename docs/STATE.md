@@ -63,6 +63,13 @@
 
 ---
 
+## GitHub Repository
+
+- **Repo:** https://github.com/FreddyAITest/nemoclaw-agent-workspace
+- **Owner:** FreddyAITest (ID: 120685972)
+- **PAT:** stored in `~/.git-credentials` (git credential helper)
+- **Token scopes:** repo (full), read:user, gist
+
 ## Operational Notes
 
 - **Safety Rule:** Always ask for confirmation before deleting non-empty directories or making irreversible system changes.

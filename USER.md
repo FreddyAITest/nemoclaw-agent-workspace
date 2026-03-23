@@ -1,7 +1,8 @@
 # USER.md - About Your Human
 
 - **Name:** (fill in)
-- **What to call them:** (you — the German with ideas)
+- **Name:** Elias
+- **What to call them:** Elias
 - **Pronouns:** (optional)
 - **Timezone:** Europe/Berlin (likely — Germany)
 - **Native language:** German
